@@ -6,7 +6,7 @@ First objective on using the Web-Scrapper you must install the following.
 	- Download Python & Pycharm from your browser of choice
         - Pycharm is basically an IDE (integrated dev environment) its mainly used to create python programs but can be used for other programming objectives.
 
-![jetbrain](https://imgur.com/2TNZhLC)
+![jetbrain](speech_images/1.jpg)
 
 
 
