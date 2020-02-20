@@ -1,5 +1,6 @@
 Welcome to the Monster-Scrap wiki, feel free to use this as a tutorial on starting the program. 
 You can also use the powerpoint or outline as a guide as well.
+![Powerpoint & Outline Documents](https://github.com/CyborgVillager/Monster-Scrap/tree/master/documents)
 
 The main purpose for this project is to make your job on finding careers much more efficient without the hassle of having distractions, or dealing with un-wanted information that can be present at the site.
 
